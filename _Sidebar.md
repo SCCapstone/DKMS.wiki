@@ -1,1 +1,1 @@
-* 2022-09-02 [Form Teams Milestone](https://github.com/SCCapstone/DKMS/wiki/Milestones-2022-09-02-Team-Organization)
+* [Milestones](https://github.com/SCCapstone/DKMS/wiki/Milestones)
