@@ -8,4 +8,4 @@ Yes, we can do this, but all of these things are done on separate applications o
 
 By using Spotify's open API we will be able to collect this data and transform it into a web application using React and Javascript. 
 
-We want to allow users to easily interact and share their favorite music all in one space. In a socially focused web application. A place to allow all these interactions in a visually friendly and highly interactive space. This web application will allow for these types of interactions to be able to happen while also visualizing data such as your top songs or favorite artist all into one single place. 
+We want to allow users to easily interact and share their favorite music all in one space. In a socially focused web application. A place to allow all these interactions in a visually friendly and highly interactive space. This web application will allow for these types of interactions to be able to happen while also visualizing data such as your top songs or favorite artist all in a single place. 
