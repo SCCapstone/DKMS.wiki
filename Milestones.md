@@ -6,7 +6,7 @@ See all of our wiki-based milestone submissions here!
 
 ## Personas and User Stories
 
-- Charlie
-- Dale
+- [Charlie](https://github.com/SCCapstone/DKMS/wiki/Personas#charlie)
+- [Dale](https://github.com/SCCapstone/DKMS/wiki/Personas#dale)
 - [Maddie](https://github.com/SCCapstone/DKMS/wiki/Personas#maddie)
 - [User Stories](https://github.com/SCCapstone/DKMS/wiki/User-Stories)
