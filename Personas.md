@@ -1,5 +1,4 @@
 # Charlie
-![](https://generated.photos/face/joyful-asian-young-adult-male-with-short-brown-hair-and-brown-eyes--5e6888f26d3b380006f21f33)
 
 Name: Charlie Park
 
