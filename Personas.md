@@ -1,4 +1,23 @@
 # Charlie
+![](https://images.generated.photos/8jiNOcykBUiQRSg1k8SPiim7UCkXUYtyvpJ1yIgik1Q/rs:fit:512:512/wm:0.95:sowe:18:18:0.33/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy92M18w/MzEzMTE5LmpwZw.jpg)
+
+Name: Charlie Park
+
+Age: 18
+
+Income: Part time washing dishes at local restaurant 
+
+Education: University Student studying Finance 
+
+Professional Title: Student 
+
+Other Details: Parents pay for Subscriptions
+
+Favorite artists: Joji, Frank Ocean, Frank Sinatra, Playboi Carti, 
+
+Social Media use: Average - Owns almost every major Media Platforms such as Instagram, Snapchat, Tiktok, BeReal 
+
+Charlie is a university student studying Finance. As a part-time working washing dishes, he does not spend money on subscriptions rather his parents pay for all his entertainment subscriptions. He listens to music everyday when he studies and goes to work. He spends on average 2 hours a day on social media. Charlie is looking for social media platform where he 
 
 # Dale
 
