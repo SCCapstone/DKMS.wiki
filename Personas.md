@@ -21,7 +21,28 @@ Charlie is a university student studying Finance. As a part-time working washing
 
 # Dale
 
+<img src="https://user-images.githubusercontent.com/7117993/189550275-085f4f77-7536-4f31-bc90-baaa4bc5f6b7.jpeg" width="200" height="200">
+
+## Demographic Information
+
+- **Name:** Dale Roberts
+- **Age:** 45
+- **Income:** $90,000
+- **Education:** Bachelor’s
+- **Job Status:** Engineer 
+- **Favorite Artist(s):** Old Crow Medicine Show
+
+## Biography
+
+Dale Roberts is a civil engineer in his mid-40s. He’s noticed that he’s recently begun to lose touch with the people close to him — he doesn’t see his friends as often as he’d like and his kids are beginning to blossom into their own individuals. One thing that he holds very important to his life is discovering music. He finds himself at ease when he can chat with someone about a song, artist or other music news.
+
+## Goals
+
+Dale is looking for a platform that will let him easily connect with his friends to discuss music. He’d like to both share what he’s currently into and see what his friends have recently discovered. He’d also like to use these same techniques to try to connect better with his children.
+
+
 # Maddie
+
 ![middleschoolgirl](https://user-images.githubusercontent.com/77420992/189548193-af53212d-cec5-4302-b212-f1fae210605f.jpeg)
 
 Name: Maddie Young
