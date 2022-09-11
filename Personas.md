@@ -6,10 +6,15 @@
 ![middleschoolgirl](https://user-images.githubusercontent.com/77420992/189548193-af53212d-cec5-4302-b212-f1fae210605f.jpeg)
 
 Name: Maddie Young
+
 Age: 13
+
 Income: Weekly allowance from parents
+
 Education: Middle school
+
 Professional title: Student
+
 Favorite Artists: Taylor Swift, Harry Styles, and Doja Cat
 
 Maddie is a 13-year old middle school student who has just begun to enjoy the excitements of social media. She loves to keep up with with her friends so they can constantly  be updated on what’s going on in each others’ lives. She loves to run track, play with her dogs, and go to the lake to swim with her friends.
