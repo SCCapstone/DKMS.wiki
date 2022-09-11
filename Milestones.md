@@ -8,5 +8,5 @@ See all of our wiki-based milestone submissions here!
 
 - Charlie
 - Dale
-- Maddie
+- [Maddie](https://github.com/SCCapstone/DKMS/wiki/Personas/Maddie)
 - [User Stories](https://github.com/SCCapstone/DKMS/wiki/User-Stories)
