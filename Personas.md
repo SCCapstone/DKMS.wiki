@@ -4,6 +4,7 @@
 
 # Maddie
 ![middleschoolgirl](https://user-images.githubusercontent.com/77420992/189548193-af53212d-cec5-4302-b212-f1fae210605f.jpeg)
+
 Name: Maddie Young
 Age: 13
 Income: Weekly allowance from parents
