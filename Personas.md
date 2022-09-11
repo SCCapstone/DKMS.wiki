@@ -1,5 +1,5 @@
 # Charlie
-![](https://images.generated.photos/8jiNOcykBUiQRSg1k8SPiim7UCkXUYtyvpJ1yIgik1Q/rs:fit:512:512/wm:0.95:sowe:18:18:0.33/czM6Ly9pY29uczgu/Z3Bob3Rvcy1wcm9k/LnBob3Rvcy92M18w/MzEzMTE5LmpwZw.jpg)
+![](https://generated.photos/face/joyful-asian-young-adult-male-with-short-brown-hair-and-brown-eyes--5e6888f26d3b380006f21f33)
 
 Name: Charlie Park
 
