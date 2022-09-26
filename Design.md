@@ -2,10 +2,23 @@
 
 ## Live Demo
 
-[link here]
+[Figma](https://www.figma.com/proto/21jR0kO3T6lNu1mGpon5m3/Primary-Screens?node-id=1%3A2&scaling=contain&page-id=0%3A1&starting-point-node-id=1%3A2)
+
 ## Screenshots
 
-[images here]
+*Click to see full-sized image*
+
+### Pages
+[![Feed.md.png](https://tinypic.host/images/2022/09/26/Feed.md.png)](https://tinypic.host/i/HpEgg)
+[![Forum.md.png](https://tinypic.host/images/2022/09/26/Forum.md.png)](https://tinypic.host/i/HpJ1d)
+[![Profile.md.png](https://tinypic.host/images/2022/09/26/Profile.md.png)](https://tinypic.host/i/HpFIY)
+[![Settings.md.png](https://tinypic.host/images/2022/09/26/Settings.md.png)](https://tinypic.host/i/HpIea)
+
+### Sidebar Menu
+
+[![Friends-View.md.png](https://tinypic.host/images/2022/09/26/Friends-View.md.png)](https://tinypic.host/i/Hpx6q)
+[![Notifications-View.md.png](https://tinypic.host/images/2022/09/26/Notifications-View.md.png)](https://tinypic.host/i/Hp3DL)
+[![Playback-View.md.png](https://tinypic.host/images/2022/09/26/Playback-View.md.png)](https://tinypic.host/i/Hp5U0)
 
 # Initial Notes
 - primary feed
