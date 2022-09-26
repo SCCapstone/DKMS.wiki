@@ -1,5 +1,13 @@
-# Main Pages
+# Design
 
+## Live Demo
+
+[link here]
+## Screenshots
+
+[images here]
+
+# Initial Notes
 - primary feed
 - profile page (my + others' view)
   - followers (friends vs. artists)
