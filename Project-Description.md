@@ -21,11 +21,11 @@ We want to allow users to easily interact and share their favorite music all in 
 - ESLint
 - Next-Auth
 - SASS
-- database integration (TBD)
+- aws-amplify or mysql
 
 ## Back
 
-- database (TBD)
+- AWS Amplify OR Amazon RDS
 
 ## API
 - [Spotify Web API](https://developer.spotify.com/documentation/web-api/)
