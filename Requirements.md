@@ -1,7 +1,7 @@
 1. The user can login 🌱 
 1. The user can log out 🌱
 1. The user can navigate to other pages using the left primary menu 🌱 [Left Menu](https://user-images.githubusercontent.com/77420992/194107445-1a6eecc4-e225-4f54-bcf9-eec13c1f67cd.png)
-1. The user can pull out a notifications tab using the right sidebar 🌱
+1. The user can pull out a notifications tab using the right sidebar 🌱 [Right Menu](https://user-images.githubusercontent.com/77420992/194107973-0d19c0fb-7a85-45f6-a2f1-66ac01c36280.png)
 1. The user can pull out a friends tab using the right sidebar 🌱
 1. The user can pull out a playback tab using the right sidebar 🌱
 1. The user can CRUD feed item(s) 🌱
@@ -72,4 +72,7 @@
 
 ## Design Images
 <img width="124" alt="Screen Shot 2022-10-05 at 12 01 22 PM" src="https://user-images.githubusercontent.com/77420992/194107445-1a6eecc4-e225-4f54-bcf9-eec13c1f67cd.png">
+
+<img width="153" alt="Screen Shot 2022-10-05 at 12 03 51 PM" src="https://user-images.githubusercontent.com/77420992/194107973-0d19c0fb-7a85-45f6-a2f1-66ac01c36280.png">
+
 
