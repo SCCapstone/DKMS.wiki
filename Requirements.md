@@ -1,6 +1,6 @@
 1. The user can login 🌱 
 1. The user can log out 🌱
-1. The user can navigate to other pages using the left primary menu 🌱 [DI 1](https://user-images.githubusercontent.com/77420992/194107445-1a6eecc4-e225-4f54-bcf9-eec13c1f67cd.png)
+1. The user can navigate to other pages using the left primary menu 🌱 [Left Menu](https://user-images.githubusercontent.com/77420992/194107445-1a6eecc4-e225-4f54-bcf9-eec13c1f67cd.png)
 1. The user can pull out a notifications tab using the right sidebar 🌱
 1. The user can pull out a friends tab using the right sidebar 🌱
 1. The user can pull out a playback tab using the right sidebar 🌱
