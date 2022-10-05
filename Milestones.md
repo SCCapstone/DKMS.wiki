@@ -18,4 +18,4 @@ See all of our wiki-based milestone submissions here!
 - [Notes](https://github.com/SCCapstone/DKMS/wiki/Design#initial-notes)
 
 ## Requirements
-- Requirements (https://github.com/SCCapstone/DKMS/wiki/Requirements)
+- [Requirements](https://github.com/SCCapstone/DKMS/wiki/Requirements)
