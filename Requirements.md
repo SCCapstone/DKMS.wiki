@@ -40,7 +40,7 @@
 1. The user can navigate to a playlist without leaving the app 🌿 
 1. The user can choose between light and dark modes 🌿 
 1. The user can change their display name 🌿 
-1. The user can skip currently playing song -2 
+1. The user can skip currently playing song 🌿 
 1. The user can go to previous song 🌿 
 1. The user can play the current song 🌿 
 1. The user can pause the current song 🌿 
