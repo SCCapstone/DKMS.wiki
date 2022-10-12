@@ -1,0 +1,1 @@
+Here we will describe the architecture of our application. 
