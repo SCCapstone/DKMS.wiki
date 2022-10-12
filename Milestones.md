@@ -19,3 +19,6 @@ See all of our wiki-based milestone submissions here!
 
 ## Requirements
 - [Requirements](https://github.com/SCCapstone/DKMS/wiki/Requirements)
+
+## Architecture
+- [Architecture](https://github.com/SCCapstone/DKMS/wiki/Architecture)
