@@ -164,3 +164,38 @@ Songs:
 - releaseDate: date that indicates the date the song was released
 
 ## Common Queries
+
+Create Post:
+INSERT INTO Posts (id, type, username, body, likes, picture)
+
+Delete Post:
+DELETE FROM Posts
+WHERE id = x;
+
+Create Comment:
+INSERT INTO Comments (id, username, body, title)
+
+Search for Artist:
+SELECT name
+FROM Artists
+WHERE name = ‘xyz’;
+
+Search for Album:
+SELECT title
+FROM Albums
+WHERE title = ‘xyz’;
+
+Search for Song:
+SELECT title
+FROM Songs
+WHERE title = ‘xyz’;
+
+Change Settings:
+UPDATE Settings
+SET showListeningActivity = !showListeningActivity;
+
+UPDATE Settings
+SET Volume = x;
+
+UPDATE Settings
+SET Language = ‘English’;
