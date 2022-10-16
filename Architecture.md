@@ -167,7 +167,8 @@ Playlists:
 
 - id: int that is used to distinguish each playlist
 - title: string that indicates the title of the playlist
-- owner: user id that date that indicates the date the song was released
+- owner: user id that indicates the owner of the playlist
+- songs: list of song id's for songs included in the playlist
 
 ## Common Queries
 
@@ -194,6 +195,11 @@ Search for Album:
 Search for Song:
 - SELECT title
 - FROM Songs
+- WHERE title = ‘xyz’;
+
+Search for Playlist:
+- SELECT title
+- FROM Playlists
 - WHERE title = ‘xyz’;
 
 Change Settings:
