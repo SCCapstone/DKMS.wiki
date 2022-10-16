@@ -24,6 +24,10 @@
 
 [![Settings.md.png](https://tinypic.host/images/2022/09/26/Settings.md.png)](https://tinypic.host/i/HpIea)
 
+#### Search
+
+<img src="https://user-images.githubusercontent.com/7117993/196049402-39b68fdc-8b28-4fb5-9980-c317ea5e4b44.png" alt="Search.md.png" width="500"/>
+
 ### Sidebar Menu
 
 #### Friends View
