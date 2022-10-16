@@ -53,15 +53,14 @@ Search will be handled in two ways: a search query followed by a single optional
   - /[search-query]/[scope]
 
 ## REST API
-Query parameters for following methods 
+- Query parameters for following methods 
+Spotify ID - Base-62 identifier that finds artist, track, album, playlist, etc
 
+Spotify user ID/URL - Unique string to identify Spotify User
 - GET - Retrieves resources 
 - POST - Creates resources
 - PUT - Changes and/or replaces resources or collections
 - DELETE - Deletes resources 
-Spotify ID - Base-62 identifier that finds artist, track, album, playlist, etc
-
-Spotify user ID/URL - Unique string to identify Spotify User
 
 ## Views
 
