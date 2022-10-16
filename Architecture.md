@@ -100,7 +100,7 @@ Search will be handled in two ways: a search query followed by a single optional
 
 ## Database Schema
 
-![Tables](https://user-images.githubusercontent.com/71657089/196059811-c9c08921-076d-4a12-9d9b-88db68456eb2.png)
+![Tables](https://user-images.githubusercontent.com/71657089/196062357-1d243910-c2e9-4333-b65d-052964abe1dc.png)
 
 Posts:
 
