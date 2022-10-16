@@ -10,7 +10,7 @@
 - **What each person will work on:**
   - Dalton: configuration of infrastructure/build tools, Next setup, API routes
   - Kevin:
-  - Mason: development/maintenance of database, 
+  - Mason: development/maintenance of database, development of the various pages, interfacing with the Spotify Web API
   - Sophie:
 
 ## Deployment
