@@ -163,6 +163,12 @@ Songs:
 - title: string that indicates the title of the song
 - releaseDate: date that indicates the date the song was released
 
+Playlists:
+
+- id: int that is used to distinguish each playlist
+- title: string that indicates the title of the playlist
+- owner: user id that date that indicates the date the song was released
+
 ## Common Queries
 
 Create Post:
