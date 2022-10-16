@@ -166,7 +166,7 @@ Songs:
 ## Common Queries
 
 Create Post:
-INSERT INTO Posts (id, type, username, body, likes, picture)
+\nINSERT INTO Posts (id, type, username, body, likes, picture)
 
 Delete Post:
 DELETE FROM Posts
