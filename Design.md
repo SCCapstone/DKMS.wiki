@@ -9,15 +9,34 @@
 *Click to see full-sized image*
 
 ### Pages
+
+#### Feed
+
 [![Feed.md.png](https://tinypic.host/images/2022/09/26/Feed.md.png)](https://tinypic.host/i/HpEgg)
+
+#### Forum 
 [![Forum.md.png](https://tinypic.host/images/2022/09/26/Forum.md.png)](https://tinypic.host/i/HpJ1d)
+
+#### Profile
 [![Profile.md.png](https://tinypic.host/images/2022/09/26/Profile.md.png)](https://tinypic.host/i/HpFIY)
+
+#### Settings
+
 [![Settings.md.png](https://tinypic.host/images/2022/09/26/Settings.md.png)](https://tinypic.host/i/HpIea)
 
 ### Sidebar Menu
 
+#### Friends View
+
 [![Friends-View.md.png](https://tinypic.host/images/2022/09/26/Friends-View.md.png)](https://tinypic.host/i/Hpx6q)
+
+#### Notifications View
+
 [![Notifications-View.md.png](https://tinypic.host/images/2022/09/26/Notifications-View.md.png)](https://tinypic.host/i/Hp3DL)
+
+
+#### Playback View
+
 [![Playback-View.md.png](https://tinypic.host/images/2022/09/26/Playback-View.md.png)](https://tinypic.host/i/Hp5U0)
 
 # Initial Notes
