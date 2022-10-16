@@ -168,7 +168,7 @@ Songs:
 Create Post:
 - INSERT INTO Posts (id, type, username, body, likes, picture)
 
-- Delete Post:
+Delete Post:
 - DELETE FROM Posts
 - WHERE id = x;
 
