@@ -10,7 +10,7 @@
 - **What each person will work on:**
   - Dalton: configuration of infrastructure/build tools, Next setup, API routes
   - Kevin:
-  - Mason:
+  - Mason: development/maintenance of database, 
   - Sophie:
 
 ## Deployment
