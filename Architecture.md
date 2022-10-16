@@ -60,7 +60,8 @@ Query parameters for following methods
 - PUT - Changes and/or replaces resources or collections
 - DELETE - Deletes resources 
 Spotify ID - Base-62 identifier that finds artist, track, album, playlist, etc
-Spofity user ID/URL - Unique string to identify Spotify User
+
+Spotify user ID/URL - Unique string to identify Spotify User
 
 ## Views
 
