@@ -104,63 +104,63 @@ Search will be handled in two ways: a search query followed by a single optional
 
 Posts:
 
--id: int that is used to distinguish each post
--type: string that distinguishes between 'feed' and 'forum' posts
--username: string that identifies the user who owns the post
--body: string that contains the content of the post
--likes: int that indicates how many likes a post has received
--comments: list of comments posted by the owner of the post or other users
--picture: image that contains the picture associated with the post, should the user choose to include a picture
+- id: int that is used to distinguish each post
+- type: string that distinguishes between 'feed' and 'forum' posts
+- username: string that identifies the user who owns the post
+- body: string that contains the content of the post
+- likes: int that indicates how many likes a post has received
+- comments: list of comments posted by the owner of the post or other users
+- picture: image that contains the picture associated with the post, should the user choose to include a picture
 
 Users:
 
--id: int that is used to distinguish each user
--username: string that displays in the app to distinguish between users on the front end of the app
--profilePicture: image that displays the user’s profile picture in the ‘Profile’ page of the app
--pinnedSongs: list of songs that contains the songs a user has pinned
--playlists: list of playlists which contains all the user’s public playlists.
--followedArtists: list of artist id’s that the user is following
--friends: list of user id’s that the user is following
--showListeningActivity: boolean that allows the user to choose whether to make their listening activity public to their friends
--language: string that allows the user to select a language preference in the app
--volume: int that controls the maximum playback volume
--autoplay: boolean that allows the user to choose whether music will play automatically at the end of a previous song
--privateAccount: boolean that allows the user to choose whether to make their profile public or private
--posts: list of post id’s that belong to the user
--notifications: list of notification id’s that belong to the user
+- id: int that is used to distinguish each user
+- username: string that displays in the app to distinguish between users on the front end of the app
+- profilePicture: image that displays the user’s profile picture in the ‘Profile’ page of the app
+- pinnedSongs: list of songs that contains the songs a user has pinned
+- playlists: list of playlists which contains all the user’s public playlists.
+- followedArtists: list of artist id’s that the user is following
+- friends: list of user id’s that the user is following
+- showListeningActivity: boolean that allows the user to choose whether to make their listening activity public to their friends
+- language: string that allows the user to select a language preference in the app
+- volume: int that controls the maximum playback volume
+- autoplay: boolean that allows the user to choose whether music will play automatically at the end of a previous song
+- privateAccount: boolean that allows the user to choose whether to make their profile public or private
+- posts: list of post id’s that belong to the user
+- notifications: list of notification id’s that belong to the user
 
 Comments:
 
--id: int that is used to distinguish each comment
--username: string that represents the user who posted the comment
--body: string that contains the content of the comment
--time: smalldatetime that provides a timestamp of the comment
+- id: int that is used to distinguish each comment
+- username: string that represents the user who posted the comment
+- body: string that contains the content of the comment
+- time: smalldatetime that provides a timestamp of the comment 
 
 Notifications:
 
--id: int that is used to distinguish each notification
--title: string that gives a brief indication of the notification’s content
--time: smalldatetime that gives the timestamp of the notification
--body: string that gives a description of the notification
+- id: int that is used to distinguish each notification
+- title: string that gives a brief indication of the notification’s content
+- time: smalldatetime that gives the timestamp of the notification
+- body: string that gives a description of the notification
 
 Artists:
 
--id: int that is used to distinguish each artist
--name: string that indicates the name of the artist
--albums: list of album id’s for album released by the artist
--songs: list of song id’s for songs released by the artist
+- id: int that is used to distinguish each artist
+- name: string that indicates the name of the artist
+- albums: list of album id’s for album released by the artist
+- songs: list of song id’s for songs released by the artist
 
 Albums:
 
--id: int that is used to distinguish each album
--title: string that indicates the title of the album
--songs: list of song id’s for songs included on the album
--releaseDate: date that indicates the date the album was released
+- id: int that is used to distinguish each album
+- title: string that indicates the title of the album
+- songs: list of song id’s for songs included on the album
+- releaseDate: date that indicates the date the album was released
 
 Songs:
 
--id: int that is used to distinguish each song
--title: string that indicates the title of the song
--releaseDate: date that indicates the date the song was released
+- id: int that is used to distinguish each song
+- title: string that indicates the title of the song
+- releaseDate: date that indicates the date the song was released
 
 ## Common Queries
