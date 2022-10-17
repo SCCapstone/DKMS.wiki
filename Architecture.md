@@ -11,7 +11,7 @@
   - Dalton: configuration of infrastructure/build tools, Next setup, API routes
   - Kevin:
   - Mason: development/maintenance of database, development of the various pages, interfacing with the Spotify Web API
-  - Sophie:
+  - Sophie: Frontend, database setup, cloud service setup
 
 ## Deployment
 
