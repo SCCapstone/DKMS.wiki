@@ -9,7 +9,7 @@
 - **Package Manager:** Yarn
 - **What each person will work on:**
   - Dalton: configuration of infrastructure/build tools, Next setup, API routes
-  - Kevin:
+  - Kevin: database development, Frontend UX/UI
   - Mason: development/maintenance of database, development of the various pages, interfacing with the Spotify Web API
   - Sophie: Frontend, database setup, cloud service setup
 
