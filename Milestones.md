@@ -22,3 +22,8 @@ See all of our wiki-based milestone submissions here!
 
 ## Architecture
 - [Architecture](https://github.com/SCCapstone/DKMS/wiki/Architecture)
+
+## Ethical, Legal, and Security Issues
+- [Ethical Issues](https://github.com/SCCapstone/DKMS/wiki/Ethical-Issues)
+- [Legal Issues](https://github.com/SCCapstone/DKMS/wiki/Legal-Issues)
+- [Security Issues](https://github.com/SCCapstone/DKMS/wiki/Security-Issues)
