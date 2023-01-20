@@ -69,6 +69,7 @@
 1. The user can click on notifications to navigate to new releases 🌼 [Notifications View](https://user-images.githubusercontent.com/77420992/194108338-12122943-2251-47fb-9af9-4f766454bc12.png)
 1. The user can click on the the notification to delete the notification 🌼 [Notifications View](https://user-images.githubusercontent.com/77420992/194108338-12122943-2251-47fb-9af9-4f766454bc12.png)
 1. User can click on a song or album that another user is listening to to navigate to the respective song or album in the application 🌼
+1. The user can choose custom light and dark themes 🌼
 
 ## Design Images
 <img width="124" alt="Screen Shot 2022-10-05 at 12 01 22 PM" src="https://user-images.githubusercontent.com/77420992/194107445-1a6eecc4-e225-4f54-bcf9-eec13c1f67cd.png">
