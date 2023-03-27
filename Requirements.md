@@ -10,14 +10,13 @@
 - [x] 6.  The user can pull out a playback tab using the right sidebar 🌱 [Playback View](https://user-images.githubusercontent.com/77420992/194108455-7485a68d-7743-4b74-a909-2a6662551840.png)
 - [x] 7.  The user can CRUD feed item(s) 🌱 [Feed Items](https://user-images.githubusercontent.com/77420992/194108581-67917f72-f502-4747-93d3-3fcc7a029c7c.png)
 - [x] 8.  The user can CRUD feed comment(s) 🌱
-- [ ] 9.  The user can forward feed item(s) to other users 🌱
 - [x] 10. The user can click on usernames to navigate to user’s profile 🌱
 - [x] 11. The user can see the currently selected account’s feed posts on their profile page 🌱 [Feed](https://user-images.githubusercontent.com/77420992/194108581-67917f72-f502-4747-93d3-3fcc7a029c7c.png)
 - [x] 12. The user can follow friends in the app 🌱
 - [x] 13. The user can unfollow friends in the app 🌱
 - [x] 14. The user can see the currently selected account’s picture on the profile page 🌱
 - [x] 15. The user can search profiles, playlists, songs, and artists 🌱 [Search](https://user-images.githubusercontent.com/77420992/194108954-46fe5327-3339-435b-ada9-f918d33ea10f.png)
-- [ ] 16. The user can filter the search by profiles, playlists, songs, and artists 🌱
+- [x] 16. The user can filter the search by profiles, playlists, songs, and artists 🌱
 - [x] 17. The user can navigate to an individual profile in the app from the search results 🌱 [Profile](https://user-images.githubusercontent.com/77420992/194109134-321dcb67-378e-4a16-9e4e-e89e95f15004.png)
 - [x] 18. The user can open a song, artist, or playlist in Spotify from the search results 🌱
 - [x] 19. The user can press on settings categories to change specific settings 🌱 [Settings](https://user-images.githubusercontent.com/77420992/194109268-ed6f3079-a5b4-4288-a638-292804b76028.png)
@@ -27,26 +26,22 @@
 
 ## Level 2 (want to have) 🌿
 
+### Feed
+
 - [x] 23. The user can like feed item(s) 🌿 [Feed](https://user-images.githubusercontent.com/77420992/194108581-67917f72-f502-4747-93d3-3fcc7a029c7c.png)
 - [x] 24. The user can unlike feed item(s) 🌿 [Feed](https://user-images.githubusercontent.com/77420992/194108581-67917f72-f502-4747-93d3-3fcc7a029c7c.png)
-- [ ] 25. The user can CRUD forum post(s) 🌿 [Forum](https://user-images.githubusercontent.com/77420992/194109508-bbbd5788-83fd-4be9-b17f-07a0ae460798.png)
-- [ ] 26. The user can CRUD forum comment(s) 🌿 [Forum](https://user-images.githubusercontent.com/77420992/194109508-bbbd5788-83fd-4be9-b17f-07a0ae460798.png)
-- [ ] 27. The user can like forum post(s) 🌿 [Forum](https://user-images.githubusercontent.com/77420992/194109508-bbbd5788-83fd-4be9-b17f-07a0ae460798.png)
-- [ ] 28. The user can unlike forum post(s) 🌿 [Forum](https://user-images.githubusercontent.com/77420992/194109508-bbbd5788-83fd-4be9-b17f-07a0ae460798.png)
-- [ ] 29. The user can forward forum post(s) to other users 🌿 [Forum](https://user-images.githubusercontent.com/77420992/194109508-bbbd5788-83fd-4be9-b17f-07a0ae460798.png)
-- [ ] 30. The user can click on condensed forum post to navigate to forum post’s page 🌿
-- [ ] 31. The user can see the currently selected account’s pinned songs on their profile page 🌿 [Pinned Songs](https://user-images.githubusercontent.com/77420992/194109646-839a7aee-ebda-4abd-be72-36cc8de16db3.png)
-- [ ] 32. The user can pin songs from the pinned song search function to their profile page 🌿
-- [ ] 33. The user can see the currently selected account’s friends’ profile pictures on their profile page 🌿
+- [x] 25-30. were integrated into the primary feed instead of being a separate page 🌿
+
+### Profile
+
+- [x] 31. The user can see the currently selected account’s top tracks on their profile page 🌿 [Pinned Songs](https://user-images.githubusercontent.com/77420992/194109646-839a7aee-ebda-4abd-be72-36cc8de16db3.png)
+- [x] 32. The user can see the currently selected account’s top artists on their profile page 🌿 [Pinned Songs](https://user-images.githubusercontent.com/77420992/194109646-839a7aee-ebda-4abd-be72-36cc8de16db3.png)
+- [ ] 33. The user can see the currently selected account’s music analysis on their profile page 🌿
 - [ ] 34. The user can see the currently selected account’s playlists on the profile page 🌿
-- [ ] 35. The user can see the currently selected account’s followed artists on the profile page 🌿
-- [ ] 36. The user can click on the edit icon on their personal profile to edit their profile page 🌿
+
+### Playback
+
 - [ ] 37. The user can play a song through Spotify without leaving the app 🌿
-- [x] 38. The user can navigate to a song without leaving the app 🌿
-- [x] 39. The user can navigate to an artist without leaving the app 🌿
-- [x] 40. The user can navigate to a playlist without leaving the app 🌿
-- [x] 41. The user can choose between light and dark modes 🌿
-- [x] 42. The user can change their display name 🌿
 - [ ] 43. The user can skip currently playing song 🌿
 - [ ] 44. The user can go to previous song 🌿
 - [ ] 45. The user can play the current song 🌿
@@ -59,27 +54,48 @@
 - [ ] 52. The user can share a song from the playback view to their feed 🌿
 - [ ] 53. The user can like individual songs from the playback view 🌿
 - [ ] 54. The user can unlike individual songs from the playback view 🌿
+
+### Music Pages
+
+- [x] 38. The user can navigate to a song without leaving the app 🌿
+- [x] 39. The user can navigate to an artist without leaving the app 🌿
+- [x] 40. The user can navigate to a playlist without leaving the app 🌿
+
+### Settings
+
+- [x] 41. The user can choose between light and dark modes 🌿
+- [x] 42. The user can change their display name 🌿
+
+### Notifications / Sidebar
+
 - [x] 55. User can click on notifications to navigate to posts & comments 🌿
 - [x] 56. User can click on a username to navigate to the respective profile 🌿
 - [x] 57. User can click on a song or album that another user is listening to to navigate to the respective song or album in Spotify 🌿
 
 ## Level 3 (nice to have) 🌼
 
+### Feed
+
 - [x] 58. The user can bookmark feed item(s) 🌼
-- [ ] 59. The user can hover over a username to see that agent’s currently playing song 🌼
-- [ ] 60. The user can pin songs to their profile page from anywhere songs are displayed🌼
+
+### Music Pages
+
 - [x] 61. The user can follow artists 🌼 [Followed Artists](https://user-images.githubusercontent.com/77420992/194109865-5caf3670-c024-4eab-8da8-42de30153aa2.png)
 - [x] 62. The user can unfollow artists 🌼 [Followed Artists](https://user-images.githubusercontent.com/77420992/194109865-5caf3670-c024-4eab-8da8-42de30153aa2.png)
+
+### Playback
+
 - [ ] 63. The user can fast forward/rewind/scrub the current song 🌼
 - [ ] 64. The user can navigate to the currently playing song without leaving the app 🌼
 - [ ] 65. The user can navigate to the currently playing playlist without leaving the app 🌼
 - [ ] 66. The user can navigate to the currently playing artist without leaving the app 🌼
 - [ ] 67. The user can navigate to the currently playing album without leaving the app 🌼
-- [ ] 68. The user can send a song to a friend from the playback view 🌼
+
+### Sidebar
+
 - [ ] 69. The user can click on notifications to navigate to new releases 🌼 [Notifications View](https://user-images.githubusercontent.com/77420992/194108338-12122943-2251-47fb-9af9-4f766454bc12.png)
 - [x] 70. The user can click on the the notification to delete the notification 🌼 [Notifications View](https://user-images.githubusercontent.com/77420992/194108338-12122943-2251-47fb-9af9-4f766454bc12.png)
 - [x] 71. User can click on a song or album that another user is listening to to navigate to the respective song or album in the application 🌼
-- [x] 72. The user can choose custom light and dark themes 🌼
 
 ## Design Images
 
