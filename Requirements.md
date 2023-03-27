@@ -30,14 +30,12 @@
 
 - [x] 23. The user can like feed item(s) 🌿 [Feed](https://user-images.githubusercontent.com/77420992/194108581-67917f72-f502-4747-93d3-3fcc7a029c7c.png)
 - [x] 24. The user can unlike feed item(s) 🌿 [Feed](https://user-images.githubusercontent.com/77420992/194108581-67917f72-f502-4747-93d3-3fcc7a029c7c.png)
-- [x] 25-30. were integrated into the primary feed instead of being a separate page 🌿
 
 ### Profile
 
 - [x] 31. The user can see the currently selected account’s top tracks on their profile page 🌿 [Pinned Songs](https://user-images.githubusercontent.com/77420992/194109646-839a7aee-ebda-4abd-be72-36cc8de16db3.png)
 - [x] 32. The user can see the currently selected account’s top artists on their profile page 🌿 [Pinned Songs](https://user-images.githubusercontent.com/77420992/194109646-839a7aee-ebda-4abd-be72-36cc8de16db3.png)
-- [ ] 33. The user can see the currently selected account’s music analysis on their profile page 🌿
-- [ ] 34. The user can see the currently selected account’s playlists on the profile page 🌿
+- [ ] 33. The user can see the currently selected account’s playlists on the profile page 🌿
 
 ### Playback
 
@@ -46,6 +44,7 @@
 - [ ] 44. The user can go to previous song 🌿
 - [ ] 45. The user can play the current song 🌿
 - [ ] 46. The user can pause the current song 🌿
+- [ ] 36. The user can repeat the queue of currently playing songs 🌿
 - [ ] 47. The user can shuffle the queue of currently playing songs 🌿
 - [ ] 48. The user can see the title of the current song in playback view 🌿 [Playback View](https://user-images.githubusercontent.com/77420992/194108455-7485a68d-7743-4b74-a909-2a6662551840.png)
 - [ ] 49. The user can see the artist of the current song in playback view 🌿 [Playback View](https://user-images.githubusercontent.com/77420992/194108455-7485a68d-7743-4b74-a909-2a6662551840.png)
@@ -77,14 +76,32 @@
 ### Feed
 
 - [x] 58. The user can bookmark feed item(s) 🌼
+- [x] 59. The user can post a song to their feed 🌼
+- [ ] 60. The user can add a text caption to the song posted to the feed 🌼
+- [ ] 68. The user can see both a global feed and a feed of just people they follow 🌼
+- [ ] 72. The user can change a privacy setting to hide their posts from the global feed 🌼
 
 ### Music Pages
 
+- [ ] 33. The user can see the currently selected account’s music analysis on their profile page 🌼
 - [x] 61. The user can follow artists 🌼 [Followed Artists](https://user-images.githubusercontent.com/77420992/194109865-5caf3670-c024-4eab-8da8-42de30153aa2.png)
 - [x] 62. The user can unfollow artists 🌼 [Followed Artists](https://user-images.githubusercontent.com/77420992/194109865-5caf3670-c024-4eab-8da8-42de30153aa2.png)
+- [x] 73. The user can see audio analysis for a track on the track page 🌼
+- [ ] 74. The user can see audio analysis for an album on the album page 🌼
+- [ ] 75. The user can see audio analysis for an artist on the artist page 🌼
+- [ ] 76. The user can see audio analysis for a playlist on the playlist page 🌼
+
+### Recommendations
+
+- [ ] 77. The user can see recommended tracks based on their top music on the recommendations page 🌼
+- [ ] 78. The user can see recommended artists based on their top music on the recommendations page 🌼
+- [ ] 79. The user can see tracks similar to the current track on the track page 🌼
+- [ ] 80. The user can see artists similar to the current artist on the artist page 🌼
 
 ### Playback
 
+- [ ] 81. The user can see a list of devices available for playback 🌼
+- [ ] 82. The user can see an error if they attempt to control playback on a non-premium account 🌼
 - [ ] 63. The user can fast forward/rewind/scrub the current song 🌼
 - [ ] 64. The user can navigate to the currently playing song without leaving the app 🌼
 - [ ] 65. The user can navigate to the currently playing playlist without leaving the app 🌼
