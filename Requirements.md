@@ -78,24 +78,24 @@
 - [x] 58. The user can bookmark feed item(s) 🌼
 - [x] 59. The user can post a song to their feed 🌼
 - [ ] 60. The user can add a text caption to the song posted to the feed 🌼
-- [ ] 68. The user can see both a global feed and a feed of just people they follow 🌼
+- [x] 68. The user can see both a global feed and a feed of just people they follow 🌼
 - [ ] 72. The user can change a privacy setting to hide their posts from the global feed 🌼
 
 ### Music Pages
 
-- [ ] 33. The user can see the currently selected account’s music analysis on their profile page 🌼
+- [x] 33. The user can see the currently selected account’s music analysis on their profile page 🌼
 - [x] 61. The user can follow artists 🌼 [Followed Artists](https://user-images.githubusercontent.com/77420992/194109865-5caf3670-c024-4eab-8da8-42de30153aa2.png)
 - [x] 62. The user can unfollow artists 🌼 [Followed Artists](https://user-images.githubusercontent.com/77420992/194109865-5caf3670-c024-4eab-8da8-42de30153aa2.png)
 - [x] 73. The user can see audio analysis for a track on the track page 🌼
-- [ ] 74. The user can see audio analysis for an album on the album page 🌼
-- [ ] 75. The user can see audio analysis for an artist on the artist page 🌼
-- [ ] 76. The user can see audio analysis for a playlist on the playlist page 🌼
+- [x] 74. The user can see audio analysis for an album on the album page 🌼
+- [x] 75. The user can see audio analysis for an artist on the artist page 🌼
+- [x] 76. The user can see audio analysis for a playlist on the playlist page 🌼
 
 ### Recommendations
 
-- [ ] 77. The user can see recommended tracks based on their top music on the recommendations page 🌼
+- [x] 77. The user can see recommended tracks based on their top music on the recommendations page 🌼
 - [ ] 78. The user can see recommended artists based on their top music on the recommendations page 🌼
-- [ ] 79. The user can see tracks similar to the current track on the track page 🌼
+- [x] 79. The user can see tracks similar to the current track on the track page 🌼
 - [ ] 80. The user can see artists similar to the current artist on the artist page 🌼
 
 ### Playback
